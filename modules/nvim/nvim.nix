@@ -11,7 +11,7 @@
   flake.homeModules.nvim =
     {
       pkgs,
-      lib,
+      config,
       ...
     }:
     {
@@ -75,9 +75,9 @@
                     "term://*"
                   ];
                   workspaces = {
-                    c = "/home/erogig/dotfiles";
-                    ".c" = "/home/erogig/.config";
-                    esek = "/home/erogig/dev/esek";
+                    c = "${config.home.homeDirectory}/dotfiles";
+                    ".c" = "${config.home.homeDirectory}/.config";
+                    esek = "${config.home.homeDirectory}/dev/esek";
                   };
                 };
               };
