@@ -141,6 +141,8 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -168,6 +170,8 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = false
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = false
         show_weather = true
@@ -195,6 +199,8 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = false
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = false
         show_weather = true
@@ -222,6 +228,8 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -249,6 +257,8 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -276,6 +286,8 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = false
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = false
         show_weather = true
@@ -332,7 +344,11 @@ layer = "overlay"
 
 [osd]
 background_opacity = 0.89999997988343239
+follow_focused_output = true
 position = "bottom_center"
+
+    [osd.kinds]
+    media = false
 
 [plugin_settings."aristides/udiskie"]
 manager_layer = "overlay"
@@ -374,6 +390,7 @@ polkit_agent = true
 enabled = false
 
 [theme]
+builtin = "Noctalia"
 community_palette = "Oxocarbon"
 custom_palette = "stylix"
 mode = "dark"
