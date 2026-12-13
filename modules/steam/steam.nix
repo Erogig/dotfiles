@@ -24,7 +24,7 @@
           "-h 1440"
           "-s 0.5"
           "--force-windows-fullscreen"
-          "-r 170"
+          "-r 164"
           "-o 30"
         ];
       };
