@@ -23,6 +23,7 @@ let
       nautilus
       networkmanager
       nix
+      nixcord
       noctalia
       nvim
       printing
@@ -34,7 +35,7 @@ let
       sway-audio-idle-inhibit
       opencode
       util
-      vesktop
+      # vesktop
       # vr
       vscode
       wireguard
@@ -108,6 +109,7 @@ in
 
     imports = (modules self.homeModules) ++ [
       inputs.nixvim.homeModules.nixvim
+      inputs.nixcord.homeModules.nixcord
     ];
 
     home.username = "erogig";

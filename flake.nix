@@ -25,6 +25,8 @@
 
     nixvim.url = "github:nix-community/nixvim";
 
+    nixcord.url = "github:4evy/nixcord";
+
     esek-ai = {
       url = "github:esek/ai";
       inputs.flake-parts.follows = "flake-parts";
