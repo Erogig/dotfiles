@@ -1,6 +1,6 @@
 
 hl.on("hyprland.start", function ()
-    hl.exec_cmd("pidof -q vesktop || vesktop", {workspace = "name:discord"})
+    hl.exec_cmd("pidof -q equibop || equibop", {workspace = "name:discord"})
     hl.exec_cmd("pidof -q librewolf || librewolf", {workspace = "name:browser"})
     hl.exec_cmd("pidof -q rmpc || kitty rmpc", {workspace = "name:music"})
     hl.exec_cmd("pidof -q btop || kitty btop", {workspace = "name:top"})
